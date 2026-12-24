@@ -1,0 +1,9 @@
+可选的逻辑复测，不影响正式工程。results.txt 为本次 11 项测试输出。
+本次环境为 Linux、g++、C++17、OpenCV 4.10。安装完整 OpenCV 4 开发包并配置 pkg-config 后，在 EyeKey 目录运行
+g++ -std=c++17 -I. ../验证记录/check.cpp $(pkg-config --cflags --libs opencv4) -o check
+./check
+Windows 如需复测，可用 VS 的 x64 Native Tools Command Prompt 进入 EyeKey 文件夹。以 D:\opencv\build 为例，可执行
+cl /EHsc /utf-8 /std:c++17 /I. /I"D:\opencv\build\include" "..\验证记录\check.cpp" /link /LIBPATH:"D:\opencv\build\x64\vc16\lib" opencv_world490.lib user32.lib
+set "PATH=D:\opencv\build\x64\vc16\bin;%PATH%"
+check.exe
+请不要把 check.cpp 加入主项目，否则会有两个 main。测试使用模拟信号，不要求摄像头。Windows 命令为复现参考，未在本环境执行。

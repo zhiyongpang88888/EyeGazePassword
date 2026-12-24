@@ -1,0 +1,11 @@
+01 PASS H practice: nine simulated positions, no entry
+02 PASS short stay
+03 PASS sustained hold: only one entry
+04 PASS H 1234 accepted
+05 PASS undo then 1235 rejected
+06 PASS reset, interrupted dwell and lost face
+07 PASS leave and return: 11
+08 PASS G indistinguishable positions rejected
+09 PASS G ideal synthetic points 5/5
+10 PASS B short blink ignored
+11 PASS B simulated long blinks accepted 1234
