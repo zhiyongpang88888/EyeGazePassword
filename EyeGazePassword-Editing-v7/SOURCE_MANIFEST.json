@@ -1,0 +1,82 @@
+[
+  {
+    "file": "src/EyeCalibrationAnalysis.h",
+    "sha256": "58f9481fcefba1a9296ffa66f8a3160d46adc809c3a43fd63e5c1ac51cb8c890"
+  },
+  {
+    "file": "src/EyeSignalSelector.h",
+    "sha256": "93916d702cc2d3c04feb0fa9ea55aeadcd00fd81b5b17f92496859b1705d914b"
+  },
+  {
+    "file": "src/GazeInputController.h",
+    "sha256": "0e638946acfdf27a612825bcf44433eb370a41ca3c5560042d78e9ba2cdc5c43"
+  },
+  {
+    "file": "src/GazeTracker.cpp",
+    "sha256": "3841b631e843ee2734eaf3d496642c34af9e97a8002588f8cb7fe3cf3251c091"
+  },
+  {
+    "file": "src/GazeTracker.h",
+    "sha256": "72d019fd7294e3ad6a3f0e03bdea2cb9b0c9f51144649b16c76aef3edd15aeee"
+  },
+  {
+    "file": "src/main.cpp",
+    "sha256": "419a82847cc49d18f99039c28f003a12d131756a26be7e80d513798f4a33e072"
+  },
+  {
+    "file": "src/PasswordGate.cpp",
+    "sha256": "c89b4c35c2301b41855fafa5b7df9f01a81eaa89ea713620eec7989282c2ef05"
+  },
+  {
+    "file": "src/PasswordGate.h",
+    "sha256": "cd944854ce03530cd9b9f7fbaaef574a663e41871940d0d5048c833807bf1f4c"
+  },
+  {
+    "file": "src/PupilLocator.h",
+    "sha256": "10ff05963cefd0716747b926ec1afd74f0cc1b65336a173dbd204369e1f4d3a2"
+  },
+  {
+    "file": "src/VoiceGuide.cpp",
+    "sha256": "43a7156ca91f390970d5189b001656c14235f97d871a105d932ff4cc7085d1f6"
+  },
+  {
+    "file": "src/VoiceGuide.h",
+    "sha256": "0c10f7183cfb5b8838327fd837c5f2179d182e328fe525f6e66d1407e88ce6ee"
+  },
+  {
+    "file": "EyeGazePassword.sln",
+    "sha256": "53975f40551687c2a293904b9da2799ea5de0625cb8911712d3e8d984ada651b"
+  },
+  {
+    "file": "EyeGazePassword.vcxproj",
+    "sha256": "390cb081d2898baa73d234bb8c16f9f37c8f45f88d2b802012f5ed4ff3590627"
+  },
+  {
+    "file": "EyeGazePassword.vcxproj.filters",
+    "sha256": "f982926d91b7cf722eda3a4a520799963d9af087baeec6905a9701eec4e877c1"
+  },
+  {
+    "file": "启动眼控Demo.cmd",
+    "sha256": "c781e40b5e2e0b5668d51c40ce9834308f8ddb590c0a6f6dc8ac846b4c5aa227"
+  },
+  {
+    "file": "data/haarcascades/haarcascade_eye.xml",
+    "sha256": "71cc64fc305a355dc60067880f6fbbd43dd155bd63ee3844661a1bda34b2fd8c"
+  },
+  {
+    "file": "data/haarcascades/haarcascade_eye_tree_eyeglasses.xml",
+    "sha256": "e32f9c67935c33e9d1331eb14fa58554ff17835c03742663bcb97a892e936a57"
+  },
+  {
+    "file": "data/haarcascades/haarcascade_frontalface_alt2.xml",
+    "sha256": "7b0c967d9abbdfbde025eb9c786947d151b6426040d07a8f9562ed8fd90724b4"
+  },
+  {
+    "file": "tools/gaze_input_checks.cpp",
+    "sha256": "ee942a0fef10c7ac9633c6001b82b6dbd2893aa1208a91e7c59fdb27a2be394b"
+  },
+  {
+    "file": "tools/eye_signal_checks.cpp",
+    "sha256": "6d44d67ae1fbacf57c12820e4c69c8dca0330f245df778af9c58abb5772526d2"
+  }
+]
