@@ -6,6 +6,7 @@ struct EyeInfo {
     cv::Rect box;        // 眼睛在整幅图像中的矩形
     cv::Point2f pupil;   // 瞳孔中心（整幅图像坐标）
     bool hasPupil = false;
+    int side = -1;
 };
 
 // 一帧的检测结果
@@ -26,6 +27,22 @@ public:
 
     // 输入 BGR 帧，输出检测结果
     TrackResult process(const cv::Mat& frame);
+    bool recenter();
+    void releaseEyeReference() {
+        eyeReferenceLocked_ = false;
+        lastEyeTime_[0] = lastEyeTime_[1] = lastPairTime_ = 0;
+        validEyes_ = 0; rawUsable_ = false; hasCurrentGaze_ = false;
+    }
+    bool lockEyeReference() {
+        if (validEyes_ != 2 || lastEye_[0].area() <= 0 || lastEye_[1].area() <= 0) return false;
+        eyeReferenceLocked_ = true; return true;
+    }
+    bool eyeReferenceLocked() const { return eyeReferenceLocked_; }
+    bool rawOffset(cv::Point2f& result, bool requireBoth = false) const {
+        if (!hasCurrentGaze_ || (requireBoth && validEyes_ != 2) || !rawUsable_) return false;
+        result = rawGaze_; return true;
+    }
+    int validEyeCount() const { return validEyes_; }
 
 private:
     cv::CascadeClassifier faceCascade_;
@@ -33,6 +50,16 @@ private:
 
     // 稳定化状态：平滑 + 丢眼保持（防止十字乱跳，学生可换成卡尔曼滤波）
     cv::Point2f smoothGaze_{0.f, 0.f};   // 指数滑动平均后的视线
+    cv::Point2f rawGaze_{0.f, 0.f}, center_{0.f, 0.f};
+    bool hasCurrentGaze_ = false;
+    bool rawUsable_ = false;
+    int validEyes_ = 0;
+    cv::Point2f pairCorrection_[2]{};
+    double lastPairTime_ = 0;
+    double faceLostSince_ = 0;
+    bool eyeReferenceLocked_ = false;
+    cv::Rect2f lastEye_[2];
+    double lastEyeTime_[2] = {0, 0};
     int framesLostEyes_ = 0;             // 连续没检到眼睛的帧数
 
     // 自动量程：瞳孔物理移动小，原始偏移通常到不了 ±0.35 的分界线，
