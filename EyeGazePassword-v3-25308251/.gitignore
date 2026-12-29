@@ -1,0 +1,53 @@
+# VS
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+*.user
+*.suo
+*.aps
+*.opendb
+*.VC.db
+
+# build artifacts
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+
+# keep data but ignore big local files
+data/*.avi
+!data/test.avi
+# per-user guided calibration result (generate with K, clear with X)
+data/calibration.yml
+
+# Office temp lock files
+~$*
+
+# tools/ probe outputs (keep probe.cpp + build_probe.bat only)
+tools/*.csv
+tools/*.png
+tools/*.txt
+tools/opencv_*.dll
+tools/probe_build/
+
+# patent materials (keep local only, not published)
+发明专利-*
+专利草稿-*
+专利评估申请流程.pdf
+专利评估申请材料/
+
+# local-only upload hygiene (not part of the clean repository)
+src.bak_*/
+README.bak_*.md
+data/calibration_v*_backup.yml
+data/tuning.yml
+EyeGazePassword-AI实现全过程报告*
+figures/
+*.zip
+EyeGazePassword-实验教学案例.docx
+眼神密码系统-课设指导书.docx
+EyeGazePassword-结构体与类-教学课件.pptx
+初学者详细教程.md
