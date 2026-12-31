@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+face_landmarker.task
+face_landmarker.tmp
+gesture_recognizer.task
+gesture_recognizer.task.download
+pin_settings.json
+.pin-settings-*.tmp
+gaze_calibration.json
+.gaze-calibration-*.tmp
